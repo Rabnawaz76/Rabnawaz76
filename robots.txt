@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rabnawaz76.github.io/Rabnawaz76/sitemap.xml
